@@ -1,8 +1,8 @@
 [package]
 name = "skillvault"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-description = "Cross-platform skill sync for AI coding assistants"
+description = "The quality gate for AI coding skills"
 license = "MIT"
 
 [dependencies]
